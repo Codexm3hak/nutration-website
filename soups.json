@@ -1,0 +1,229 @@
+{
+
+"soups" : [
+    {
+      "id": 1,
+      "name": "Creamy Tomato Soup",
+      "image": "assets/img/soup/creamy-Tomato-Basil-Soup.jpg",
+      "vitamins": "A, C, K",
+      "calories": "~150 kcal / bowl",
+      "benefits": [
+        "Boosts immunity",
+        "Rich in antioxidants",
+        "Good for skin health"
+      ],
+      "recipe": [
+        "Heat olive oil in a pan.",
+        "Sauté onion and garlic until golden.",
+        "Add tomatoes and cook for 10 minutes.",
+        "Blend, then simmer with cream and seasoning."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Spinach Lentil Soup",
+      "image": "assets/img/soup/spinach-lentil-soup.jpg",
+      "vitamins": "A, C, Iron",
+      "calories": "~180 kcal / bowl",
+      "benefits": [
+        "High in protein",
+        "Supports bone health",
+        "Improves energy levels"
+      ],
+      "recipe": [
+        "Boil lentils until soft.",
+        "Add chopped spinach, carrots, and spices.",
+        "Simmer for 15 minutes.",
+        "Blend or serve chunky."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Chicken Vegetable Soup",
+      "image": "assets/img/soup/chicken-vegetable-soup.jpg",
+      "vitamins": "B6, C, Zinc",
+      "calories": "~200 kcal / bowl",
+      "benefits": [
+        "Strengthens immunity",
+        "Provides lean protein",
+        "Relieves cold symptoms"
+      ],
+      "recipe": [
+        "Boil chicken with ginger and garlic.",
+        "Shred chicken and add vegetables.",
+        "Season with herbs and simmer.",
+        "Serve hot with fresh parsley."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Carrot Ginger Soup",
+      "image": "assets/img/soup/carrot-ginger-soup.jpg",
+      "vitamins": "A, C, E",
+      "calories": "~120 kcal / bowl",
+      "benefits": [
+        "Improves digestion",
+        "Boosts eye health",
+        "Anti-inflammatory"
+      ],
+      "recipe": [
+        "Cook chopped carrots with ginger and onion.",
+        "Add vegetable stock and simmer until soft.",
+        "Blend until smooth.",
+        "Add a touch of cream or coconut milk."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Mushroom Soup",
+      "image": "assets/img/soup/Mushroom-Barley-Soup.jpg",
+      "vitamins": "D, B12",
+      "calories": "~170 kcal / bowl",
+      "benefits": [
+        "Supports immunity",
+        "Rich in antioxidants",
+        "Boosts metabolism"
+      ],
+      "recipe": [
+        "Sauté mushrooms with garlic and onion.",
+        "Add vegetable or chicken broth.",
+        "Simmer for 20 minutes.",
+        "Blend and add cream before serving."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "cabbage Soup",
+      "image": "assets/img/soup/cabbage-soup.jpg",
+      "vitamins": "C, K, B6",
+      "calories": "~80 kcal / bowl",
+      "benefits": [
+        "Detoxifies body",
+        "Promotes weight loss",
+        "Improves digestion"
+        
+      ],
+      "recipe": [
+        "Heat olive oil in a pot and sauté onion and garlic.",
+        "Add chopped cabbage, carrots, and celery.",
+        "Pour in vegetable broth and season with salt and pepper.",
+        "Simmer until vegetables are tender and serve hot."
+      ]
+        
+      
+    },
+    {
+      "id": 7,
+      "name": "Beetroot-Soup",
+      "image": "assets/img/soup/beetroot-soup.jpg",
+      "vitamins": "C, B9 (Folate), Manganese",
+      "calories": "~110 kcal / bowl",
+      "benefits": [
+        "Improves blood flow",
+        "Supports liver health",
+        "Enhances stamina"
+      ]
+      ,
+      "recipe": [
+        "Sauté onion and garlic in a little olive oil.",
+        "Add diced beetroot and carrots, then cook for 5 minutes.",
+        "Pour in broth and simmer until beets are soft.",
+        "Blend until smooth and garnish with fresh cream."
+        
+      ]},
+      {
+      "id": 8,
+      "name": "Broccoli Soup",
+      "image": "assets/img/soup/broccoli-soup.jpg",
+      "vitamins": "A, C, Potassium",
+      "calories": "~140 kcal / bowl",
+      "benefits": [
+        "Rich in antioxidants",
+        "Supports bone health",
+        "Boosts metabolism"
+        
+      ],
+      "recipe": [
+        "Steam or boil broccoli until soft.",
+        "Sauté onion and garlic in butter, then add broccoli.",
+        "Pour in broth and cook for 10 minutes.",
+        "Blend until creamy and season with salt and pepper."
+        
+      ]},
+      {
+      "id": 9,
+      "name": "Green-detox Soup",
+      "image": "assets/img/soup/green-detox-soup.webp",
+      "vitamins": "A, C, Potassium",
+      "calories": "~140 kcal / bowl",
+      "benefits": [
+        "Boosts immunity",
+        "Good for heart health",
+        "Supports eye health"
+      ],
+      "recipe": [
+        "Sauté spinach, kale, and celery in olive oil.",
+        "Add zucchini and broccoli with a little ginger.",
+        "Pour in vegetable broth and cook until soft.",
+        "Blend smooth and add lemon juice before serving."
+       
+      ]},
+  
+
+  {
+      "id": 10,
+      "name": "sweet potato Soup",
+      "image": "assets/img/soup/sweet-potato-soup.jpg",
+      "vitamins": "A, C, B6",
+      "calories": "~170 kcal / bowl",
+      "benefits": [
+        "Boosts energy",
+        "Supports healthy skin",
+        "Strengthens immunity"
+      ],
+      "recipe": [
+        "Sauté onion and garlic in a pot.",
+        "Add diced sweet potatoes and cook for 5 minutes.",
+        "Pour in broth and simmer until potatoes are soft.",
+        "Blend smooth and season with cinnamon or pepper."
+      ]},
+
+      {
+      "id": 11,
+      "name": "Herb yogurt Soup",
+      "image": "assets/img/soup/herb-yogurt.jpg",
+      "vitamins": "A, B, C, k, B12",
+      "calories": "~150 kcal / bowl",
+      "benefits": [
+        "Good for bones and muscles",
+        "Rich in antioxidants",
+        "Helps digestive"
+      ],
+      "recipe": [
+        "Whisk yogurt with a little water until smooth.",
+        "Add chopped mint, dill, and coriander.",
+        "Stir in garlic, salt, and black pepper.",
+        "Chill for 30 minutes and serve cold as soup."
+      ]},
+
+      {
+      "id": 12,
+      "name": "Parsnip pera Soup",
+      "image": "assets/img/soup/parsnip-soup",
+      "vitamins": "C, K, Folate",
+      "calories": "~170 kcal / bowl",
+      "benefits": [
+        "Good for skin and immunity",
+        "Naturally sweet and creamy",
+        "Gives natural energy"
+      ],
+      "recipe": [
+        "Sauté onion and garlic in butter.",
+        "Add chopped parsnip and pear, then cook for 5 minutes.",
+        "Pour in broth and simmer until soft.",
+        "Blend smooth and season with nutmeg or pepper."
+      ]}
+
+  ]
+  }
+  

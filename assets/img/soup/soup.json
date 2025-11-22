@@ -1,0 +1,111 @@
+"soup" [
+    {
+      "id": 1,
+      "name": "Creamy Tomato Soup",
+      "image": "https://images.unsplash.com/photo-1604908177522-040d6f2f6f91?auto=format&fit=crop&w=800&q=80",
+      "vitamins": "A, C, K",
+      "calories": "~150 kcal / bowl",
+      "benefits": [
+        "Boosts immunity",
+        "Rich in antioxidants",
+        "Good for skin health"
+      ],
+      "recipe": [
+        "Heat olive oil in a pan.",
+        "Sauté onion and garlic until golden.",
+        "Add tomatoes and cook for 10 minutes.",
+        "Blend, then simmer with cream and seasoning."
+      ]
+    }
+
+    {
+      "id": 2,
+      "name": "Spinach Lentil Soup",
+      "image": "https://images.unsplash.com/photo-1617196039897-1e055c9b8720?auto=format&fit=crop&w=800&q=80",
+      "vitamins": "A, C, Iron",
+      "calories": "~180 kcal / bowl",
+      "benefits": [
+        "High in protein",
+        "Supports bone health",
+        "Improves energy levels"
+      ],
+      "recipe": [
+        "Boil lentils until soft.",
+        "Add chopped spinach, carrots, and spices.",
+        "Simmer for 15 minutes.",
+        "Blend or serve chunky."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Chicken Vegetable Soup",
+      "image": "https://images.unsplash.com/photo-1627662050983-3b2f9d2c22e4?auto=format&fit=crop&w=800&q=80",
+      "vitamins": "B6, C, Zinc",
+      "calories": "~200 kcal / bowl",
+      "benefits": [
+        "Strengthens immunity",
+        "Provides lean protein",
+        "Relieves cold symptoms"
+      ],
+      "recipe": [
+        "Boil chicken with ginger and garlic.",
+        "Shred chicken and add vegetables.",
+        "Season with herbs and simmer.",
+        "Serve hot with fresh parsley."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Carrot Ginger Soup",
+      "image": "https://images.unsplash.com/photo-1561043433-aaf687c4cf4e?auto=format&fit=crop&w=800&q=80",
+      "vitamins": "A, C, E",
+      "calories": "~120 kcal / bowl",
+      "benefits": [
+        "Improves digestion",
+        "Boosts eye health",
+        "Anti-inflammatory"
+      ],
+      "recipe": [
+        "Cook chopped carrots with ginger and onion.",
+        "Add vegetable stock and simmer until soft.",
+        "Blend until smooth.",
+        "Add a touch of cream or coconut milk."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Mushroom Soup",
+      "image": "https://images.unsplash.com/photo-1606755962773-6b56c3d0b7a7?auto=format&fit=crop&w=800&q=80",
+      "vitamins": "D, B12",
+      "calories": "~170 kcal / bowl",
+      "benefits": [
+        "Supports immunity",
+        "Rich in antioxidants",
+        "Boosts metabolism"
+      ],
+      "recipe": [
+        "Sauté mushrooms with garlic and onion.",
+        "Add vegetable or chicken broth.",
+        "Simmer for 20 minutes.",
+        "Blend and add cream before serving."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Pumpkin Soup",
+      "image": "assets/img/soup/cabbage-soup.jpg",
+      "vitamins": "A, C, Potassium",
+      "calories": "~140 kcal / bowl",
+      "benefits": [
+        "Boosts immunity",
+        "Good for heart health",
+        "Supports eye health"
+      ],
+      "recipe": [
+        "Roast pumpkin cubes until soft.",
+        "Blend with vegetable stock and spices.",
+        "Simmer for 10 minutes.",
+        "Top with roasted seeds or cream."
+      ]
+    }
+  ]

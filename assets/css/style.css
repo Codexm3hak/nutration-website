@@ -1,0 +1,531 @@
+:root {
+  --primary-color: #8ec038;
+  --secondary-color: #da2424;
+  --mid-dark: #292d35;
+  --full-dark: #1e2228;
+  --light-text: rgba(255, 255, 255, 0.65);
+  --heading-font: "Fira Sans", sans-serif;
+  --heading-font-2: "Sacramento", cursive;
+  --parapgraph-font: "Open Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: #fff;
+  margin: 0;
+  font-family: var(--parapgraph-font);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem; /* 16px */
+  line-height: 1.6;
+  color: #222; /* dark gray for better readability */
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+  font-weight: 400; /* Bebas Neue has only one usable weight */
+  font-style: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0 0 1rem; /* space below headings */
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem); /* 40–64px depending on screen */
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem); /* 32–48px depending on screen */
+}
+
+p {
+  font-family: var(--parapgraph-font);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem; /* 16px */
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+.light-text {
+  color: var(--light-text);
+}
+.section-title {
+  font-family: var(--heading-font-2);
+  font-weight: 400;
+  font-size: 40px;
+  text-transform: capitalize;
+  color: var(--primary-color);
+}
+.section-paragraph {
+  font-size: 14px;
+  line-height: 2em;
+  font-family: var(--parapgraph-font);
+  font-weight: 400;
+  color: var(--mid-dark);
+}
+/* .btn {
+  width: 100%;
+  max-width: 250px;
+  padding: 20px 10px !important;
+  font-size: 18px;
+  font-weight: 600;
+} */
+.btn-success {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+.btn-success:hover {
+  transition: 0.3s;
+  background-color: #fff;
+  color: var(--primary-color);
+  border-color: #fff;
+}
+.btn-danger {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+.btn-danger:hover {
+  transition: 0.3s;
+  background-color: #fff;
+  color: var(--secondary-color);
+  border-color: #fff;
+}
+.bg-success {
+  background-color: var(--primary-color) !important;
+}
+.bg-danger {
+  background-color: var(--secondary-color) !important;
+}
+.bg-white {
+  background-color: #fff !important;
+}
+/* navbar */
+nav .navbar-brand img {
+  max-width: 150px;
+}
+nav .nav-item {
+  margin: 0px 5px;
+}
+nav .nav-item .nav-link {
+  color: var(--mid-dark) !important;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 16px;
+}
+nav .nav-item .nav-link.active {
+  color: var(--primary-color) !important;
+}
+.background_img {
+  background-image: url("../img/exercise/exercise-background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom center;
+  position: relative;
+}
+
+.background_img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+.background_img-content {
+  z-index: 2;
+  position: relative;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.sub {
+  margin: 0 auto;
+  max-width: 720px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+  color: black;
+}
+
+.tag {
+  font-size: 11px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px dashed black;
+  color: black;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.ex-card-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.ex-card {
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border-radius: 10px;
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+
+.ex-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.ex-card:hover img {
+  transform: scale(1.1);
+}
+
+.ex-card p {
+  margin-top: 10px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.video-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.video-card {
+  max-width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #000;
+}
+.video-card img {
+  height: 500px;
+  object-fit: cover;
+  object-position: center center;
+}
+.video-card:hover {
+  transform: scale(1.05);
+}
+
+iframe {
+  width: 200%;
+  height: 250px;
+  border: none;
+}
+
+/* Reels style */
+.video-card.reel iframe {
+  height: 300px; /* Taller for reels look */
+}
+
+/* Hero Section */
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  background: var(--primary-color);
+}
+/* .banner-text {
+   max-width: 50%;
+}  */
+.banner-text h2 {
+  color: #fff;
+}
+.banner-text p {
+  color: #fff;
+}
+.btn {
+  padding: 10px 20px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.hero img {
+  max-width: 40%;
+  border-radius: 10px;
+}
+
+/* Section Heading */
+h2 {
+  text-align: center;
+  margin: 0;
+}
+
+/* Video Cards */
+.video-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0 20px 40px;
+}
+.video-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.video-card:hover {
+  transform: scale(1.05);
+}
+iframe,
+img {
+  width: 100%;
+  height: 200px;
+  border: none;
+}
+.video-card p {
+  padding: 15px;
+  margin: 0;
+}
+
+/* Quote Section */
+.quote {
+  background: #fbe9e7;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 1.5rem;
+  font-style: italic;
+}
+
+/* footer */
+ footer {
+ background-color: var(--mid-dark); }
+
+footer .footerLogo img {
+  width: 100%;
+  max-width: 150px;
+}
+footer .quickLinks h3 {
+  color: var(--primary-color);
+  text-transform: unset;
+  font-weight: 700;
+}
+footer .quickLinks ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+}
+footer .quickLinks ul li {
+  list-style: none;
+}
+footer .quickLinks ul a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+}
+.footer a:hover {
+  color: var(--primary-color);
+}
+.footer .fab {
+  color: #555;
+  transition: color 0.3s;
+}
+.footer .fab:hover {
+  color: var(--primary-color);
+}
+.footer-copyright {
+  background: var(--full-dark);
+  padding: 20px 20px;
+}
+.footer-copyright p {
+  color: var(--light-text);
+  margin: 0;
+}
+/* Responsive */
+@media (max-width: 1024px) {
+  .card-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .video-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .card-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .video-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 2 page/*
+  /*  juices  */
+
+/* Grid (4 cards in one line) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 per row */
+  gap: 16px; /* space between cards */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero {
+  background-image: url("../img/diet/bg-img2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom center;
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 50%);
+  z-index: 1;
+}
+
+.hero-content {
+  z-index: 2;
+  position: relative;
+}
+
+/* Card Styling */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  overflow: hidden; /* rounds the image corners */
+  border: 1px solid #edf2f7;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 160px; /* all images same height */
+  object-fit: cover; /* crop image*/
+}
+
+.card-content {
+  padding: 14px 14px 16px;
+}
+.card h3 {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.meta {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: start;
+  gap: 5px;
+}
+.meta span {
+  background: var(--primary-color);
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 25px;
+}
+
+.card ul {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card ul li {
+  display: flex;
+  color: var(--mid-dark);
+  margin: 4px 0;
+  font-size: 14px;
+  align-items: center;
+  gap: 5px;
+}
+.card ul li i {
+  color: var(--primary-color);
+}
+#foods h6 {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 18px;
+}
+#foods .nutri-badge {
+  background: var(--primary-color);
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 25px;
+  font-size: 14px;
+}
+/* Small screens (optional: make it 2 per row) */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* Very small screens (1 per row) */
+@media (max-width: 520px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* one month plan */
+

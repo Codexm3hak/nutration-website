@@ -1,0 +1,619 @@
+{
+  "juices": [
+    {
+      "id": 1,
+      "name": "Orange Juice",
+      "image": "assets/img/diet/orange detox.jpeg",
+      "vitamins": "C, A",
+      "calories": "~110 kcal / 250ml",
+      "benefits": [
+        "Boosts immunity",
+        "Good for skin health",
+        "Rich in antioxidants"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Apple Juice",
+      "image": "assets/img/diet/apple juice.jpeg",
+      "vitamins": "C, K",
+      "calories": "~115 kcal / 250ml",
+      "benefits": [
+        "Supports heart health",
+        "Hydrating & refreshing",
+        "Contains beneficial polyphenols"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Carrot Juice",
+      "image": "assets/img/diet/carrot juice.jpg",
+      "vitamins": "A, K, B6",
+      "calories": "~95 kcal / 250ml",
+      "benefits": [
+        "Great for eyesight",
+        "Supports skin & hair",
+        "Anti‑inflammatory carotenoids"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Beetroot Juice",
+      "image": "assets/img/diet/beet juice.avif",
+      "vitamins": "B9, C",
+      "calories": "~100 kcal / 250ml",
+      "benefits": [
+        "May improve stamina",
+        "Supports blood pressure",
+        "Nitrate rich"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Pomegranate Juice",
+      "image": "assets/img/diet/pomegranate-juice.jpg",
+      "vitamins": "C, K",
+      "calories": "~130 kcal / 250ml",
+      "benefits": [
+        "Powerful antioxidants",
+        "Supports heart health",
+        "Anti‑inflammatory properties"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Mango Juice",
+      "image": "assets/img/diet/mango refresh.webp",
+      "vitamins": "A, C, E",
+      "calories": "~140 kcal / 250ml",
+      "benefits": [
+        "Energy booster",
+        "Good for skin glow",
+        "Rich in carotenoids"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Pineapple Juice",
+      "image": "assets/img/diet/pineapple juice.jpeg",
+      "vitamins": "C, B6",
+      "calories": "~132 kcal / 250ml",
+      "benefits": [
+        "Contains bromelain",
+        "Aids digestion",
+        "Tropical refreshment"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Watermelon Juice",
+      "image": "assets/img/diet/watermelon_cooler.jpg",
+      "vitamins": "A, C",
+      "calories": "~80 kcal / 250ml",
+      "benefits": [
+        "Highly hydrating",
+        "Cooling in summer",
+        "Contains lycopene"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Grape Juice",
+      "image": "assets/img/diet/grapes juices.jpg",
+      "vitamins": "C, K",
+      "calories": "~150 kcal / 250ml",
+      "benefits": [
+        "Rich in resveratrol",
+        "Heart‑friendly antioxidants",
+        "Sweet & energizing"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Kiwi Juice",
+      "image": "assets/img/diet/kiwi juice.webp",
+      "vitamins": "C, E, K",
+      "calories": "~100 kcal / 250ml",
+      "benefits": [
+        "Boosts collagen",
+        "Aids digestion (actinidin)",
+        "Tangy & refreshing"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Strawberry Juice",
+      "image": "assets/img/diet/strawberry juices.jpg",
+      "vitamins": "C, B9",
+      "calories": "~90 kcal / 250ml",
+      "benefits": [
+        "Antioxidant rich",
+        "Supports skin health",
+        "Light & fruity"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Blueberry Juice",
+      "image": "assets/img/diet/blueberry juices.avif",
+      "vitamins": "C, K",
+      "calories": "~95 kcal / 250ml",
+      "benefits": [
+        "Brain‑friendly polyphenols",
+        "Supports heart health",
+        "Deep purple antioxidants"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Spinach Green Juice",
+      "image": "assets/img/diet/spinach juice.jpg",
+      "vitamins": "A, C, K",
+      "calories": "~70 kcal / 250ml",
+      "benefits": [
+        "Iron & folate source",
+        "Great for skin & hair",
+        "Low calorie"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Cucumber Mint Juice",
+      "image": "assets/img/diet/Cucumber-Refresher.webp",
+      "vitamins": "K, C",
+      "calories": "~60 kcal / 250ml",
+      "benefits": [
+        "Very hydrating",
+        "Cooling & light",
+        "Good for digestion"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Lemon Ginger Juice",
+      "image": "assets/img/diet/lemon ginger juice.webp",
+      "vitamins": "C, B6",
+      "calories": "~50 kcal / 250ml",
+      "benefits": [
+        "Immunity support",
+        "Soothes digestion",
+        "Zesty & warming"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Celery Juice",
+      "image": "assets/img/diet/Celery juice.jpg",
+      "vitamins": "K, C",
+      "calories": "~40 kcal / 250ml",
+      "benefits": [
+        "Very low calorie",
+        "Refreshing & salty‑sweet",
+        "Hydrating electrolytes"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Tomato Juice",
+      "image": "assets/img/diet/tomato juice.jpg",
+      "vitamins": "A, C, K",
+      "calories": "~70 kcal / 250ml",
+      "benefits": [
+        "Lycopene rich",
+        "Heart support",
+        "Savory & filling"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Papaya Juice",
+      "image": "assets/img/diet/papaya juice.jpg",
+      "vitamins": "A, C, E",
+      "calories": "~120 kcal / 250ml",
+      "benefits": [
+        "Contains papain (digestion)",
+        "Good for skin",
+        "Sweet & creamy"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Guava Juice",
+      "image": "assets/img/diet/guava.jpg",
+      "vitamins": "C, A",
+      "calories": "~110 kcal / 250ml",
+      "benefits": [
+        "Very high in Vitamin C",
+        "Supports immunity",
+        "Fragrant & tropical"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Mixed Berry Juice",
+      "image": "assets/img/diet/mix berry.jpg",
+      "vitamins": "C, K",
+      "calories": "~100 kcal / 250ml",
+      "benefits": [
+        "Antioxidant blend",
+        "Bright flavor",
+        "Great for smoothies too"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "id": 1,
+      "name": "Avocado",
+      "image": "assets/img/diet/avocado.jpg",
+      "calories": "160 kcal",
+      "description": "Healthy fats & fiber",
+      "nutrients": [
+        "Vit K",
+        "Vit E",
+        "Folate",
+        "Potassium"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Oats",
+      "image": "assets/img/diet/oats.jpg",
+      "calories": "389 kcal",
+      "description": "Beta‑glucan fiber",
+      "nutrients": [
+        "B1",
+        "Iron",
+        "Magnesium",
+        "Zinc"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Greek Yogurt",
+      "image": "assets/img/diet/greek yogurt.webp",
+      "calories": "59 kcal",
+      "description": "Protein & probiotics",
+      "nutrients": [
+        "Calcium",
+        "B12",
+        "Phosphorus"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Spinach",
+      "image": "assets/img/diet/spinach.jpg",
+      "calories": "23 kcal",
+      "description": "Low‑calorie micronutrient star",
+      "nutrients": [
+        "Vit K",
+        "Vit A",
+        "Folate",
+        "Iron"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Almonds",
+      "image": "assets/img/diet/almonds.webp",
+      "calories": "579 kcal",
+      "description": "Healthy fats & vitamin E",
+      "nutrients": [
+        "Vit E",
+        "Magnesium",
+        "Fiber"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Salmon",
+      "image": "assets/img/diet/salmon fish.jpg",
+      "calories": "208 kcal",
+      "description": "Omega‑3 rich protein",
+      "nutrients": [
+        "Vit D",
+        "B12",
+        "Selenium"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Blueberries",
+      "image": "assets/img/diet/blueberries.jpg",
+      "calories": "57 kcal",
+      "description": "Antioxidant powerhouse",
+      "nutrients": [
+        "Vit C",
+        "Vit K",
+        "Manganese"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Chickpeas",
+      "image": "assets/img/diet/chickpeas.jpg",
+      "calories": "164 kcal",
+      "description": "Plant protein & fiber",
+      "nutrients": [
+        "Folate",
+        "Iron",
+        "B6"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Eggs",
+      "image": "assets/img/diet/egg.jpg",
+      "calories": "155 kcal",
+      "description": "Complete protein",
+      "nutrients": [
+        "Choline",
+        "Vit D",
+        "B12"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Apple",
+      "image": "assets/img/diet/apples.avif",
+      "calories": "52 kcal",
+      "description": "Fiber‑rich & hydrating",
+      "nutrients": [
+        "Vit C",
+        "Potassium",
+        "Polyphenols"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Broccoli",
+      "image": "assets/img/diet/broccoli.jpg",
+      "calories": "34 kcal",
+      "description": "Cruciferous champion",
+      "nutrients": [
+        "Vit C",
+        "Vit K",
+        "Folate"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Brown Rice",
+      "image": "assets/img/diet/Brown-Rice-FEATURE.jpg",
+      "calories": "123 kcal",
+      "description": "Whole‑grain energy",
+      "nutrients": [
+        "B1",
+        "Magnesium",
+        "Manganese"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": 1,
+      "name": "Mountain Climbers",
+      "image": "assets/img/exercise/mountain climber.jpg",
+      "category": "HIIT"
+    },
+    {
+      "id": 2,
+      "name": "Lunges",
+      "image": "assets/img/exercise/lunges.jpg",
+      "category": "Legs"
+    },
+    {
+      "id": 3,
+      "name": "Bicep Curl",
+      "image": "assets/img/exercise/curl arms.jpg",
+      "category": "Arms"
+    },
+    {
+      "id": 4,
+      "name": "Bicycle Crunch",
+      "image": "assets/img/exercise/bicyle crunch.jfif",
+      "category": "Core"
+    },
+    {
+      "id": 5,
+      "name": "Push-Up",
+      "image": "assets/img/exercise/push ups.webp",
+      "category": "Bodyweight"
+    },
+    {
+      "id": 6,
+      "name": "Tricep Dip",
+      "image": "assets/img/exercise/triceps-dips bench.webp",
+      "category": "Arms"
+    },
+    {
+      "id": 7,
+      "name": "Jump Rope",
+      "image": "assets/img/exercise/jump rope cardio.jpg",
+      "category": "Cardio"
+    },
+    {
+      "id": 8,
+      "name": "Burpees",
+      "image": "assets/img/exercise/burpees workout.webp",
+      "category": "Full Body"
+    },
+    {
+      "id": 9,
+      "name": "Deadlift",
+      "image": "assets/img/exercise/barbell-deadlifts.webp",
+      "category": "Back"
+    },
+    {
+      "id": 10,
+      "name": "Bench Press",
+      "image": "assets/img/exercise/bench press.webp",
+      "category": "Chest"
+    },
+    {
+      "id": 11,
+      "name": "Row",
+      "image": "assets/img/exercise/row cables.jpg",
+      "category": "Back"
+    },
+    {
+      "id": 12,
+      "name": "Shoulder Press",
+      "image": "assets/img/exercise/overhead shoulder.jpg",
+      "category": "Shoulders"
+    },
+    {
+      "id": 13,
+      "name": "Russian Twist",
+      "image": "assets/img/exercise/russian twist.jpg",
+      "category": "Core"
+    },
+    {
+      "id": 14,
+      "name": "Squat",
+      "image": "assets/img/exercise/squat legs.jpg",
+      "category": "Legs"
+    },
+    {
+      "id": 15,
+      "name": "Plank",
+      "image": "assets/img/exercise/plank core..jpg",
+      "category": "Core"
+    },
+    {
+      "id": 16,
+      "name": "Leg Raises",
+      "image": "assets/img/exercise/hanging legs.jpg",
+      "category": "Core"
+    },
+    {
+      "id": 17,
+      "name": "Pull-Up",
+      "image": "assets/img/exercise/pull up bar.jpg",
+      "category": "Back"
+    },
+    {
+      "id": 18,
+      "name": "Hip Thrust",
+      "image": "assets/img/exercise/hips thrust glutes.webp",
+      "category": "Glutes"
+    }
+  ],
+  
+  
+  "videos": {
+    "fitness": [
+      {
+        "id": 1,
+        "title": "Cardio Workout",
+        "src": "assets/img/exercise/cardio workout.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/cardio-workout.png"
+      },
+      {
+        "id": 2,
+        "title": "Gym Workout",
+        "src": "assets/img/exercise/gym.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/gym-workout.png"
+      },
+      {
+        "id": 3,
+        "title": "Strength Training",
+        "src": "assets/img/exercise/strenght training.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/training.png"
+      },
+      {
+        "id": 4,
+        "title": "Warm Up",
+        "src": "assets/img/exercise/warmup.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/warm-Up.png"
+      },
+      {
+        "id": 5,
+        "title": "Women Exercise 1",
+        "src": "assets/img/exercise/women ex1.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/women-ex.png"
+      },
+      {
+        "id": 6,
+        "title": "Women Exercise 2",
+        "src": "assets/img/exercise/women ex2.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/w-ex-2.png"
+      },
+      {
+        "id": 7,
+        "title": "Women Exercise 3",
+        "src": "assets/img/exercise/women ex3.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/w-ex-3.png"
+      },
+      {
+        "id": 8,
+        "title": "Women Exercise 4",
+        "src": "assets/img/exercise/women ex4.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/w-ex-4.png"
+      }
+    ],
+    "yoga": [
+      {
+        "id": 1,
+        "title": "Easy Yoga Flow",
+        "src": "assets/img/exercise/easy yoga flow.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/yoga-1.png"
+      },
+      {
+        "id": 2,
+        "title": "Full Body Stretch",
+        "src": "assets/img/exercise/full body strech.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/yoga-2.png"
+      },
+      {
+        "id": 3,
+        "title": "Yoga for Relaxation",
+        "src": "assets/img/exercise/yoga for relaxation.mp4",
+        "thumbnail" : "assets/img/exercise/thumbnail/yoga-3.png"
+      }
+    ]
+  },
+  "yogaTutorials": [
+    {
+      "id": 1,
+      "title": "Beginner Morning Yoga",
+      "image": "assets/img/exercise/drinking water.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Yoga for Flexibility",
+      "image": "assets/img/exercise/download (1).jpg"
+    },
+    {
+      "id": 3,
+      "title": "Strength Building Yoga",
+      "image": "assets/img/exercise/wrapped in morning.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Evening Relax Yoga",
+      "image": "assets/img/exercise/yoga flexibility.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Yoga for Back Pain",
+      "image": "assets/img/exercise/relase truma.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Stress Relief Yoga",
+      "image": "assets/img/exercise/strenght.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Mountain Pose Yoga",
+      "image": "assets/img/exercise/walking.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Downward Facing Yoga",
+      "image": "assets/img/exercise/meditating.jpg"
+    }
+  ]
+}

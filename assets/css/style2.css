@@ -1,0 +1,300 @@
+:root {
+  --primary-color: #8ec038;
+  --secondary-color: #da2424;
+  --mid-dark: #292d35;
+  --full-dark: #1e2228;
+  --light-text: rgba(255, 255, 255, 0.65);
+  --heading-font: "Fira Sans", sans-serif;
+  --heading-font-2: "Sacramento", cursive;
+  --parapgraph-font: "Open Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: #fff;
+  margin: 0;
+  font-family: var(--parapgraph-font);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem; /* 16px */
+  line-height: 1.6;
+  color: #222; /* dark gray for better readability */
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+  font-weight: 400; /* Bebas Neue has only one usable weight */
+  font-style: normal;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0 0 1rem; /* space below headings */
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem); /* 40–64px depending on screen */
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem); /* 32–48px depending on screen */
+}
+
+p {
+  font-family: var(--parapgraph-font);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem; /* 16px */
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+.light-text {
+  color: var(--light-text);
+}
+
+/* navbar */
+nav .navbar-brand img {
+  max-width: 150px;
+}
+nav .nav-item {
+  margin: 0px 5px;
+}
+nav .nav-item .nav-link {
+  color: var(--mid-dark) !important;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 16px;
+}
+nav .nav-item .nav-link.active {
+  color: var(--primary-color) !important;
+}
+
+
+/* General styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fdf9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hero */
+.hero {
+  background-image: url("../img/soup/soup-bg2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom center;
+  position: relative;
+  height: 80vh;
+  color: white;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 50%);
+  z-index: 1;
+}
+
+.hero-content {
+  z-index: 2;
+  position: relative;
+}
+
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body h5 {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.card-body ul {
+  padding-left: 20px;
+}
+
+.card-body li {
+  margin-bottom: 5px;
+  list-style: none;
+}
+
+.card ul li i {
+    color: var(--primary-color);
+}
+
+.card h3 {
+    font-family: var(--heading-font);
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.btn-success {
+  background-color: var(--primary-color);
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #6e9728;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #b52a37;
+}
+
+.meta {
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 8px;
+    display: flex
+;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: start;
+    gap: 5px;
+}
+
+.meta span {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 25px;
+}
+
+/* Modal */
+.modal-content {
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  animation: fadeInScale 0.3s ease;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-header {
+  border-bottom: none;
+  background-color: var(--primary-color);
+}
+
+.modal-body {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.modal-body ul li{
+  list-style : none;
+}
+
+.modal-body ul li i{
+  color: var(--primary-color);
+}
+
+.modal-body h6{
+  
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* Responsive grid */
+#soupCards .col-md-3 {
+  display: flex;
+}
+.card {
+  flex: 1;
+}
+
+/* footer */
+ footer {
+ background-color: var(--mid-dark); }
+
+footer .footerLogo img {
+  width: 100%;
+  max-width: 150px;
+}
+footer .quickLinks h3 {
+  color: var(--primary-color);
+  text-transform: unset;
+  font-weight: 700;
+}
+footer .quickLinks ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+}
+footer .quickLinks ul li {
+  list-style: none;
+}
+footer .quickLinks ul a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+}
+.footer a:hover {
+  color: var(--primary-color);
+}
+.footer .fab {
+  color: #555;
+  transition: color 0.3s;
+}
+.footer .fab:hover {
+  color: var(--primary-color);
+}
+.footer-copyright {
+  background: var(--full-dark);
+  padding: 20px 20px;
+}
+.footer-copyright p {
+  color: var(--light-text);
+  margin: 0;
+}
